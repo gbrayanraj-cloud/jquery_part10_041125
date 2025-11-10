@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>jQuery Mobile Project</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+  <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+  <style>
+    body {
+      background-color: #fffbea;
+      font-family: 'Tahoma', sans-serif;
+    }
+
+    .header-style {
+      background-color: #659fe5 !important;
+      color: #ffffff !important;
+      padding: 12px;
+      text-align: center;
+      border-bottom: 3px solid #246b45;
+    }
+
+    .footer-style {
+      background-color: #43c4ef !important;
+      color: #3b2f2f !important;
+      padding: 10px;
+      text-align: center;
+      border-top: 2px solid #72aeef;
+    }
+
+    .nav-button {
+      background-color: #83ea35 !important;
+      color: white !important;
+      border-radius: 6px !important;
+      margin: 10px 0 !important;
+      font-weight: bold;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      padding: 10px 20px;
+    }
+
+    .nav-button:hover {
+      background-color: #84e43f !important;
+    }
+
+    .main-content {
+      padding: 20px;
+      color: #333333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Home Page -->
+  <div data-role="page" id="homePage">
+
+    <div class="header-style" data-role="header">
+      <h1>MY MOBILE PROJECT</h1>
+    </div>
+
+    <div class="main-content" data-role="main" class="ui-content">
+      <h3>HOME</h3>
+      <p>This is the homepage of my jQuery Mobile project. It’s designed to be simple and responsive for mobile users. Click below to learn more.</p>
+      <a href="#aboutPage" class="nav-button">LEARN MORE</a>
+    </div>
+
+    <div class="footer-style" data-role="footer">
+      <h4>CREATED BY Guthrie 10DIT23F2033</h4>
+    </div>
+
+  </div>
+
+  <!-- About Page -->
+  <div data-role="page" id="aboutPage">
+
+    <div class="header-style" data-role="header">
+      <h1>ABOUT THIS APP</h1>
+    </div>
+
+    <div class="main-content" data-role="main" class="ui-content">
+      <h3>ABOUT</h3>
+      <p>This mobile web app was built using jQuery Mobile. It demonstrates basic navigation, styling, and layout techniques suitable for student projects.</p>
+      <a href="#homePage" class="nav-button">Back to Home</a>
+    </div>
+
+    <div class="footer-style" data-role="footer">
+      <h4>CREATED BY Guthrie 10DIT23F2033.</h4>
+    </div>
+
+  </div>
+
+</body>
+</html>

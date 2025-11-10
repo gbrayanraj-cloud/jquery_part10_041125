@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact Us - Guthrie Brayan Raj</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #fefefe;
+      text-align: center;
+    }
+    .menu {
+      margin-top: 20px;
+    }
+    .menu button {
+      margin: 6px;
+      padding: 10px 16px;
+      background-color: #dcdcdc;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .logo {
+      width: 140px;
+      margin-top: 25px;
+    }
+    .info {
+      display: none;
+      margin-top: 20px;
+      font-size: 15px;
+    }
+    .social {
+      margin-top: 30px;
+    }
+    .social div {
+      display: inline-block;
+      margin: 5px;
+      padding: 10px;
+      background-color: #e0e0e0;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="menu">
+    <button>About PSP</button>
+    <button>Services</button>
+    <button>Register</button>
+    <button>Reach Us</button>
+  </div>
+
+  <img src="ICON.PNG" class="logo" alt="PSP Logo">
+
+  <button id="showInfo">Click to Show Contact Info</button>
+
+  <div class="info">
+    <p><a href="https://wa.me/60139876543">Send a WhatsApp message</a></p>
+    <p>Call: 013-9876543</p>
+    <p>Email: guthriebrayan@psp.edu.my</p>
+    <p>Address: Politeknik Seberang Perai, Jalan Permatang Pauh, Pulau Pinang</p>
+  </div>
+
+  <div class="social">
+    <div>Facebook</div>
+    <div>Twitter</div>
+    <div>Instagram</div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $(".logo").hide().fadeIn(1500);
+
+      $("#showInfo").click(function(){
+        $(".info").slideToggle();
+      });
+
+      $(".social div").hover(function(){
+        $(this).css("opacity", "0.6");
+      }, function(){
+        $(this).css("opacity", "1");
+      });
+    });
+  </script>
+
+</body>
+</html>
